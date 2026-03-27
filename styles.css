@@ -38,3 +38,51 @@ body {
     border-radius: 100%;
     border:3px solid black;
 }
+.eye.left-eye {
+    position: relative;
+    width: 95px;
+    height: 95px;
+    background-color: white;
+    border:3px solid black;
+    border-radius: 100%;
+    top: 22%;
+    left: 25%;
+}
+.eye.right-eye {
+    position: relative;
+    width: 95px;
+    height: 95px;
+    background-color: white;
+    border:3px solid black;
+    border-radius: 100%;
+    bottom: 3%;
+    left: 48%;
+}
+.pupil {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background-color: black;
+    border-radius: 100%;
+    top: 35%;
+    left: 35%;
+}
+.nose {
+    position: absolute;
+    background-color: black;
+    border-radius: 75%;
+    height: 85px;
+    width: 55px;
+    left: 43%;
+    top: 39%;
+}
+.mouth {
+    position: absolute;
+    background-color: black;
+    width: 90px;
+    height: 55px;
+    border-bottom-right-radius: 60px;
+    border-bottom-left-radius: 60px;
+    left: 39%;
+    top: 60%;
+}
