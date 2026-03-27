@@ -10,6 +10,26 @@ body {
     width: 300px;
     height: 300px;
 }
+.ear.left-ear {
+    position: absolute;
+    background-color: #A6BECF;
+    width: 250px;
+    height: 250px;
+    right: 40%;
+    bottom: 40%;
+    border-radius: 100%;
+    border:3px solid black;
+}
+.ear.right-ear {
+    position: absolute;
+    background-color: #A6BECF;
+    width: 250px;
+    height: 250px;
+    left: 80%;
+    bottom: 40%;
+    border-radius: 100%;
+    border:3px solid black;
+}
 .head {
     position: absolute;
     background-color: #A6BECF;
